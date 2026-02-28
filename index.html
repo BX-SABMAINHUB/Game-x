@@ -941,5 +941,18 @@ document.addEventListener('keydown',e=>{
 });
 document.addEventListener('keyup',e=>{KB[e.key]=false;});
 </script>
+
+<style>
+/* CONTROLES TÁCTILES OCULTOS EN PC (pantallas anchas) - se muestran solo en móvil */
+@media (min-width: 1025px) {
+  #stick-move,
+  #stick-aim,
+  #fire-btn,
+  #dash-btn,
+  #reload-btn {
+    display: none !important;
+  }
+}
+</style>
 </body>
 </html>
